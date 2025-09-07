@@ -1,0 +1,13 @@
+﻿# Node / Vite
+node_modules/
+dist/
+.cache/
+.bun/
+*.log
+# OS
+.DS_Store
+# Docker
+*.pid
+# IDE
+.vscode/
+.idea/
